@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460">
+<rect width="800" height="460" fill="#f8fafc" rx="16"/>
+<text x="30" y="44" font-family="Arial,sans-serif" font-size="26" fill="#172e46" font-weight="700" text-anchor="start">Sarcasm detection  /  Held-out Reddit comments</text>
+<text x="30" y="79" font-family="Arial,sans-serif" font-size="18" fill="#526880" font-weight="400" text-anchor="start">Generalization accuracy (%)</text>
+<circle cx="415" cy="73" r="6" fill="#007468"/>
+<text x="429" y="79" font-family="Arial,sans-serif" font-size="17" fill="#007468" font-weight="400" text-anchor="start">Raw text</text>
+<circle cx="570" cy="73" r="6" fill="#824484"/>
+<text x="584" y="79" font-family="Arial,sans-serif" font-size="17" fill="#824484" font-weight="400" text-anchor="start">Full preprocessing</text>
+<path d="M205 124 L205 396" stroke="#dce4eb" stroke-width="1"/>
+<text x="205" y="116" font-family="Arial,sans-serif" font-size="15" fill="#526880" font-weight="400" text-anchor="middle">0</text>
+<path d="M305 124 L305 396" stroke="#dce4eb" stroke-width="1"/>
+<text x="305" y="116" font-family="Arial,sans-serif" font-size="15" fill="#526880" font-weight="400" text-anchor="middle">20</text>
+<path d="M405 124 L405 396" stroke="#dce4eb" stroke-width="1"/>
+<text x="405" y="116" font-family="Arial,sans-serif" font-size="15" fill="#526880" font-weight="400" text-anchor="middle">40</text>
+<path d="M505 124 L505 396" stroke="#dce4eb" stroke-width="1"/>
+<text x="505" y="116" font-family="Arial,sans-serif" font-size="15" fill="#526880" font-weight="400" text-anchor="middle">60</text>
+<path d="M605 124 L605 396" stroke="#dce4eb" stroke-width="1"/>
+<text x="605" y="116" font-family="Arial,sans-serif" font-size="15" fill="#526880" font-weight="400" text-anchor="middle">80</text>
+<path d="M705 124 L705 396" stroke="#dce4eb" stroke-width="1"/>
+<text x="705" y="116" font-family="Arial,sans-serif" font-size="15" fill="#526880" font-weight="400" text-anchor="middle">100</text>
+<text x="30" y="147" font-family="Arial,sans-serif" font-size="17" fill="#172e46" font-weight="600" text-anchor="start">ChatGPT-o1</text>
+<path d="M205 141 L646.85 141" stroke="#007468" stroke-width="8"/>
+<text x="655.85" y="146" font-family="Arial,sans-serif" font-size="15" fill="#007468" font-weight="700" text-anchor="start">88.37</text>
+<text x="30" y="187" font-family="Arial,sans-serif" font-size="17" fill="#172e46" font-weight="600" text-anchor="start">Logistic regression</text>
+<path d="M205 174 L561.2 174" stroke="#007468" stroke-width="8"/>
+<text x="570.2" y="179" font-family="Arial,sans-serif" font-size="15" fill="#007468" font-weight="700" text-anchor="start">71.24</text>
+<path d="M205 191 L549.7 191" stroke="#824484" stroke-width="8"/>
+<text x="558.7" y="196" font-family="Arial,sans-serif" font-size="15" fill="#824484" font-weight="700" text-anchor="start">68.94</text>
+<text x="30" y="227" font-family="Arial,sans-serif" font-size="17" fill="#172e46" font-weight="600" text-anchor="start">Naive Bayes</text>
+<path d="M205 221 L555.2 221" stroke="#007468" stroke-width="8"/>
+<text x="564.2" y="226" font-family="Arial,sans-serif" font-size="15" fill="#007468" font-weight="700" text-anchor="start">70.04</text>
+<text x="30" y="267" font-family="Arial,sans-serif" font-size="17" fill="#172e46" font-weight="600" text-anchor="start">BiLSTM</text>
+<path d="M205 261 L547.75 261" stroke="#007468" stroke-width="8"/>
+<text x="556.75" y="266" font-family="Arial,sans-serif" font-size="15" fill="#007468" font-weight="700" text-anchor="start">68.55</text>
+<text x="30" y="307" font-family="Arial,sans-serif" font-size="17" fill="#172e46" font-weight="600" text-anchor="start">RNN</text>
+<path d="M205 301 L528.8 301" stroke="#007468" stroke-width="8"/>
+<text x="537.8" y="306" font-family="Arial,sans-serif" font-size="15" fill="#007468" font-weight="700" text-anchor="start">64.76</text>
+<text x="30" y="347" font-family="Arial,sans-serif" font-size="17" fill="#172e46" font-weight="600" text-anchor="start">Random forest</text>
+<path d="M205 334 L527.95 334" stroke="#007468" stroke-width="8"/>
+<text x="536.95" y="339" font-family="Arial,sans-serif" font-size="15" fill="#007468" font-weight="700" text-anchor="start">64.59</text>
+<path d="M205 351 L503.35 351" stroke="#824484" stroke-width="8"/>
+<text x="512.35" y="356" font-family="Arial,sans-serif" font-size="15" fill="#824484" font-weight="700" text-anchor="start">59.67</text>
+<text x="30" y="387" font-family="Arial,sans-serif" font-size="17" fill="#172e46" font-weight="600" text-anchor="start">Fine-tuned BERT</text>
+<path d="M205 381 L434.20000000000005 381" stroke="#007468" stroke-width="8"/>
+<text x="443.20000000000005" y="386" font-family="Arial,sans-serif" font-size="15" fill="#007468" font-weight="700" text-anchor="start">45.84</text>
+<text x="30" y="436" font-family="Arial,sans-serif" font-size="16" fill="#526880" font-weight="400" text-anchor="start">o1 used a smaller sample. Paired bars show the two comparisons reported in §4.1.</text>
+</svg>

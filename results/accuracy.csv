@@ -1,0 +1,8 @@
+model,raw,full
+Logistic regression,71.24,68.94
+Random forest,64.59,59.67
+Naive Bayes,70.04,
+BiLSTM,68.55,
+RNN,64.76,
+Fine-tuned BERT,45.84,
+ChatGPT-o1,88.37,
