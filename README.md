@@ -2,7 +2,7 @@
 
 **McGill University · Group course project · December 2024**
 
-Consider “Oh great, another delay!” Removing *oh* and the exclamation mark leaves the event intact, but changes how a reader might hear it. We asked whether text cleaning helps a classifier recognize sarcasm in comments it has never seen.
+Consider two sentences. “I love it when the printer works on the first try.” “I love it when the printer jams on the last page.” The same opening can express delight or frustration. We tested how text preprocessing affected sarcasm detection on unseen Reddit comments.
 
 [Original course report](research/writeup.pdf) · [Team notebook](research/original.ipynb) · [Chart data](results/accuracy.csv)
 
@@ -24,4 +24,4 @@ The model scores have different evaluation budgets. The report describes a small
 
 Run `python3 plot.py` with Python 3.10 or newer. It reads values transcribed from §§4.1–4.2 of the original report. Blank cells mean no paired value was transcribed. The script requires no model downloads or API access.
 
-This revisit adds a new visualization and interpretation. The notebook and PDF preserve the group submission. The original models have not been retrained for this revisit.
+The notebook and PDF preserve our group submission. I plotted the reported results without retraining the models.
